@@ -152,7 +152,7 @@ namespace Griffin.SDKServer.Controllers
                     MustUpdateVersionStc = StaticConfig.MustUpdateVersionStc,
                     IsCloseBattle = 1,
                     PreDownloadResVersion = OfficialResourceCatalog.ResolvePreDownloadVersion(
-                        clientVersion, android ? 29759 : 29758),
+                        clientVersion, android ? 30459 : 30458),
                 },
             };
         }
